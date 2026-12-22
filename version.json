@@ -1,7 +1,7 @@
 {
-  "latest_version_code": 20,
-  "latest_version_name": "2.0.1",
-  "min_supported_version_code": 1,
+  "latest_version_code": 25,
+  "latest_version_name": "3.0.1",
+  "min_supported_version_code": 25,
   "optional_message": "Uma nova versão com melhorias visuais e ajustes está disponível na Google Play.",
   "mandatory_message": "Esta versão não é mais compatível. Atualize o jogo na Google Play para continuar jogando."
 }
